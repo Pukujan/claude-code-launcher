@@ -1,346 +1,346 @@
 {
-  "ire_main_sha": "6992c63bc90f1a210a4494680485cdc587762975",
+  "ire_main_sha": "0bea2c16c2c901f549e386b3b49e0357b287c519",
   "top20": [
     {
       "rank": 1,
-      "name": "DeepSeek V4.1 Flash",
-      "id": "cb/deepseek-v4.1-flash",
-      "eligible": false,
-      "price_in": 0.0015,
-      "price_out": 0.006
+      "name": "GLM 5.3 Flash",
+      "id": "cb/glm-5.3-flash",
+      "eligible": true,
+      "price_in": 0.00585,
+      "price_out": 0.0195
     },
     {
       "rank": 2,
-      "name": "GLM 5.3 Flash",
-      "id": "cbcn/glm-5.3-flash",
-      "eligible": true,
-      "price_in": 0.00225,
-      "price_out": 0.0075
+      "name": "GPT 5.6 Luna",
+      "id": "cx/gpt-5.6-luna",
+      "eligible": false,
+      "price_in": 0.0018,
+      "price_out": 0.0108
     },
     {
       "rank": 3,
-      "name": "MiniMax M3",
-      "id": "cbcn/minimax-m3",
+      "name": "DeepSeek V4.1 Flash",
+      "id": "cb/deepseek-v4.1-flash",
       "eligible": true,
-      "price_in": 0.006,
-      "price_out": 0.024
+      "price_in": 0.00555,
+      "price_out": 0.0222
     },
     {
       "rank": 4,
-      "name": "Qwen3.8 Flash",
-      "id": "alicn/qwen3.8-flash",
-      "eligible": true,
-      "price_in": 0.00015,
-      "price_out": 0.00047
+      "name": "Muse Spark 1.3 Contributor",
+      "id": "mai/muse-spark-1.3-contributor",
+      "eligible": false,
+      "price_in": 0.025,
+      "price_out": 0.05
     },
     {
       "rank": 5,
-      "name": "GPT 5.6 Luna",
-      "id": "cb/gpt-5.6-luna",
-      "eligible": false,
-      "price_in": 0.0022,
-      "price_out": 0.0132
+      "name": "Qwen3.8 Flash",
+      "id": "alitp/qwen3.8-flash",
+      "eligible": true,
+      "price_in": 0.02235,
+      "price_out": 0.07003
     },
     {
       "rank": 6,
-      "name": "DeepSeek V4 Flash",
-      "id": "cbcn/deepseek-v4-flash",
+      "name": "GPT 6 Luna",
+      "id": "cx/gpt-6-luna",
       "eligible": false,
-      "price_in": 0.0033,
-      "price_out": 0.0099
+      "price_in": 0.0009,
+      "price_out": 0.0045
     },
     {
       "rank": 7,
-      "name": "DeepSeek V4 Pro",
-      "id": "cbcn/deepseek-v4-pro",
-      "eligible": false,
-      "price_in": 0.00924,
-      "price_out": 0.02772
+      "name": "DeepSeek V4 Flash",
+      "id": "cbcn/deepseek-v4-flash",
+      "eligible": true,
+      "price_in": 0.0418,
+      "price_out": 0.1254
     },
     {
       "rank": 8,
-      "name": "DeepSeek V4 Pro 0813",
-      "id": "ali/deepseek-v4-pro-0813",
+      "name": "Muse Spark 1.2 Contributor",
+      "id": "mai/muse-spark-1.2-contributor",
       "eligible": false,
-      "price_in": 0.0132,
-      "price_out": 0.0396
+      "price_in": 0.025,
+      "price_out": 0.05
     },
     {
       "rank": 9,
-      "name": "Kimi K2.7 Code",
-      "id": "cbcn/kimi-k2.7",
-      "eligible": true,
-      "price_in": 0.01425,
-      "price_out": 0.06
+      "name": "MiMo V2.6 Flash",
+      "id": "ocg/mimo-v2.6-flash",
+      "eligible": false,
+      "price_in": 0.042,
+      "price_out": 0.084
     },
     {
       "rank": 10,
       "name": "DeepSeek V4 Flash 0731",
-      "id": "ali/deepseek-v4-flash-0731",
+      "id": "alicn/deepseek-v4-flash-0731",
       "eligible": false,
-      "price_in": 0.0066,
-      "price_out": 0.0198
+      "price_in": 0.0022,
+      "price_out": 0.0066
     },
     {
       "rank": 11,
-      "name": "GLM 5.3",
-      "id": "cb/glm-5.3",
-      "eligible": true,
-      "price_in": 0.0154,
-      "price_out": 0.0484
+      "name": "DeepSeek V4.1 Flash 1017",
+      "id": "alitp/deepseek-v4.1-flash-1017",
+      "eligible": false,
+      "price_in": 0.02235,
+      "price_out": 0.0894
     },
     {
       "rank": 12,
-      "name": "Gemini 3.6 Flash",
-      "id": "ag/gemini-3.6-flash-high",
+      "name": "Mistral Medium 3.5",
+      "id": "mv/mistral-medium-3-5",
       "eligible": false,
-      "price_in": 0.00075,
-      "price_out": 0.00375
+      "price_in": 0.0015,
+      "price_out": 0.0075
     },
     {
       "rank": 13,
-      "name": "Qwen3.8 Max 0902",
-      "id": "ali/qwen3.8-max-0902",
+      "name": "GLM-5.3 Flash",
+      "id": "mv/zai-glm-5-3-flash",
       "eligible": false,
-      "price_in": 0.01,
-      "price_out": 0.03
+      "price_in": 0.0027,
+      "price_out": 0.009
     },
     {
       "rank": 14,
-      "name": "MiniMax M2.7",
-      "id": "mmcn/MiniMax-M2.7",
+      "name": "MiniMax M3.1 Flash",
+      "id": "cb/minimax-m3.1-flash",
       "eligible": false,
-      "price_in": 0.0027,
-      "price_out": 0.0108
+      "price_in": 0.00585,
+      "price_out": 0.0234
     },
     {
       "rank": 15,
-      "name": "Qwen 3.8 Max",
-      "id": "ali/qwen3.8-max",
-      "eligible": true,
-      "price_in": 0.016,
-      "price_out": 0.048
+      "name": "MiniMax M3",
+      "id": "cb/minimax-m3",
+      "eligible": false,
+      "price_in": 0.0873,
+      "price_out": 0.3492
     },
     {
       "rank": 16,
-      "name": "MiMo V2.5",
-      "id": "cmc/xiaomi/mimo-v2.5",
-      "eligible": false,
-      "price_in": 0.02002,
-      "price_out": 0.04004
+      "name": "GLM 5.3",
+      "id": "cb/glm-5.3",
+      "eligible": true,
+      "price_in": 0.0518,
+      "price_out": 0.1628
     },
     {
       "rank": 17,
-      "name": "GPT 6 Luna",
-      "id": "cb/gpt-6-luna",
+      "name": "Hy4 Flash",
+      "id": "cbcn/hy4flash-free",
       "eligible": false,
-      "price_in": 0.0011,
-      "price_out": 0.0055
+      "price_in": 0.02107,
+      "price_out": 0.063455
     },
     {
       "rank": 18,
-      "name": "GLM 5.2",
-      "id": "cb/glm-5.2",
-      "eligible": true,
-      "price_in": 0.0154,
-      "price_out": 0.0484
+      "name": "DeepSeek V4.1 Flash SG",
+      "id": "cb/deepseek-v4.1-flash-sg",
+      "eligible": false,
+      "price_in": 0.00555,
+      "price_out": 0.0222
     },
     {
       "rank": 19,
-      "name": "Qwen3.8 Omni Flash",
-      "id": "alicn/qwen3.8-omni-flash",
+      "name": "DeepSeek V4 Pro",
+      "id": "cbcn/deepseek-v4-pro",
       "eligible": false,
-      "price_in": 0.00015,
-      "price_out": 0.00047
+      "price_in": 0.1254,
+      "price_out": 0.3762
     },
     {
       "rank": 20,
-      "name": "Muse Spark 1.3 Contributor",
-      "id": "cmc/meta/muse-spark-1.3-contributor",
+      "name": "MiMo V2.5",
+      "id": "ocg/mimo-v2.5",
       "eligible": false,
-      "price_in": 0.0499,
-      "price_out": 0.0998
+      "price_in": 0.042,
+      "price_out": 0.084
     }
   ],
   "frontier": [
     {
       "rank": 1,
-      "name": "GPT 6 Astra",
-      "id": "cb/gpt-6-astra",
+      "name": "GPT 6.2 Sol",
+      "id": "cx/gpt-6.2-sol",
       "eligible": true,
-      "price_in": 0.11,
-      "price_out": 0.55,
-      "context_window": 272000
+      "price_in": 0.18,
+      "price_out": 0.9,
+      "context_window": 500000
     },
     {
       "rank": 2,
-      "name": "Claude Fable 5",
-      "id": "cc/claude-fable-5",
+      "name": "Kimi K3.1",
+      "id": "alicn/kimi/kimi-k3.1-pro-highspeed",
       "eligible": true,
-      "price_in": 1.48,
-      "price_out": 7.4,
-      "context_window": null
-    },
-    {
-      "rank": 3,
-      "name": "Claude Opus 5.5",
-      "id": "cc/claude-opus-5-5",
-      "eligible": true,
-      "price_in": 0.592,
-      "price_out": 2.96,
+      "price_in": 0.04,
+      "price_out": 0.2,
       "context_window": 1000000
     },
     {
-      "rank": 4,
-      "name": "GPT 6.1 Sol",
-      "id": "cx/gpt-6.1-sol",
+      "rank": 3,
+      "name": "Grok 4.7",
+      "id": "grok/grok-4.7-build-fast",
       "eligible": true,
-      "price_in": 0.02,
-      "price_out": 0.1,
-      "context_window": 272000
+      "price_in": 0.196,
+      "price_out": 0.588,
+      "context_window": 500000
+    },
+    {
+      "rank": 4,
+      "name": "Qwen 4 Max",
+      "id": "alitp/qwen4-max-preview",
+      "eligible": true,
+      "price_in": 0.298,
+      "price_out": 0.894,
+      "context_window": 1000000
     },
     {
       "rank": 5,
-      "name": "GPT 6 Sol",
-      "id": "cb/gpt-6-sol",
+      "name": "GLM 5.4",
+      "id": "zai/glm-5.4",
       "eligible": true,
-      "price_in": 0.022,
-      "price_out": 0.11,
-      "context_window": 272000
+      "price_in": 0.0014,
+      "price_out": 0.0044,
+      "context_window": 1000000
     },
     {
       "rank": 6,
-      "name": "Gemini 3.1 Pro",
-      "id": "cb/gemini-3.1-pro",
+      "name": "GLM 5.3",
+      "id": "cb/glm-5.3",
       "eligible": true,
-      "price_in": 0.024,
-      "price_out": 0.144,
+      "price_in": 0.0518,
+      "price_out": 0.1628,
       "context_window": 1000000
     },
     {
       "rank": 7,
-      "name": "Claude Opus 4.7",
-      "id": "cb/claude-opus-4.7-1m",
-      "eligible": true,
-      "price_in": 0.055,
-      "price_out": 0.275,
-      "context_window": 1000000
+      "name": "GPT 6.2 Astra",
+      "id": "az/gpt-6.2-astra",
+      "eligible": false,
+      "price_in": 0.08,
+      "price_out": 0.4,
+      "context_window": 1050000
     },
     {
       "rank": 8,
-      "name": "Grok 4.7",
-      "id": "cb/grok-4.7",
-      "eligible": true,
-      "price_in": 0.022,
-      "price_out": 0.066,
-      "context_window": 500000
-    },
-    {
-      "rank": 9,
-      "name": "Qwen 3.8 Max",
-      "id": "ali/qwen3.8-max-0902",
-      "eligible": true,
-      "price_in": 0.01,
-      "price_out": 0.03,
+      "name": "Claude Fable 5.2",
+      "id": "az/claude-fable-5-2",
+      "eligible": false,
+      "price_in": 4.0,
+      "price_out": 20.0,
       "context_window": 1000000
     },
     {
+      "rank": 9,
+      "name": "GPT 6 Astra",
+      "id": "cx/gpt-6-astra",
+      "eligible": false,
+      "price_in": 0.9,
+      "price_out": 4.5,
+      "context_window": 272000
+    },
+    {
       "rank": 10,
-      "name": "Grok 4.6",
-      "id": "cb/grok-4.6",
-      "eligible": true,
-      "price_in": 0.022,
-      "price_out": 0.066,
-      "context_window": 500000
+      "name": "Claude Fable 5.1",
+      "id": "az/claude-fable-5-1",
+      "eligible": false,
+      "price_in": 5.0,
+      "price_out": 25.0,
+      "context_window": 1000000
     },
     {
       "rank": 11,
-      "name": "GLM 5.3",
-      "id": "cb/glm-5.3",
-      "eligible": true,
-      "price_in": 0.0154,
-      "price_out": 0.0484,
+      "name": "Claude Opus 5.5",
+      "id": "kiro/claude-opus-5.5",
+      "eligible": false,
+      "price_in": 0.28,
+      "price_out": 1.4,
       "context_window": 1000000
     },
     {
       "rank": 12,
-      "name": "GLM 5.2",
-      "id": "cb/glm-5.2",
-      "eligible": true,
-      "price_in": 0.0154,
-      "price_out": 0.0484,
+      "name": "Claude Fable 5",
+      "id": "az/claude-fable-5",
+      "eligible": false,
+      "price_in": 5.0,
+      "price_out": 25.0,
       "context_window": 1000000
     },
     {
       "rank": 13,
-      "name": "GLM 5",
-      "id": "kiro/glm-5",
-      "eligible": true,
-      "price_in": 0.5,
-      "price_out": 1.6,
-      "context_window": 200000
-    },
-    {
-      "rank": 14,
-      "name": "Claude Fable 5.1",
-      "id": "cc/claude-fable-5-1",
-      "eligible": false,
-      "price_in": 1.48,
-      "price_out": 7.4,
-      "context_window": null
-    },
-    {
-      "rank": 15,
       "name": "Claude Opus 5",
-      "id": "cc/claude-opus-5",
+      "id": "kiro/claude-opus-5",
       "eligible": false,
-      "price_in": 0.74,
-      "price_out": 3.7,
+      "price_in": 0.25,
+      "price_out": 1.25,
       "context_window": 1000000
     },
     {
-      "rank": 16,
-      "name": "GPT 5.5",
-      "id": "cb/gpt-5.5",
+      "rank": 14,
+      "name": "GPT 6.1 Sol",
+      "id": "cx/gpt-6.1-sol",
       "eligible": false,
-      "price_in": 0.045,
-      "price_out": 0.27,
-      "context_window": 272000
+      "price_in": 0.18,
+      "price_out": 0.9,
+      "context_window": 500000
+    },
+    {
+      "rank": 15,
+      "name": "GPT 5.5",
+      "id": "oai/gpt-5.5",
+      "eligible": false,
+      "price_in": 1.65,
+      "price_out": 9.9,
+      "context_window": 1050000
+    },
+    {
+      "rank": 16,
+      "name": "Gemini 3.1 Pro",
+      "id": "cb/gemini-3.1-pro",
+      "eligible": false,
+      "price_in": null,
+      "price_out": null,
+      "context_window": 1000000
     },
     {
       "rank": 17,
       "name": "Claude Sonnet 5.5",
-      "id": "ag/claude-sonnet-5-5",
+      "id": "kiro/claude-sonnet-5.5",
       "eligible": false,
-      "price_in": 0.044,
-      "price_out": 0.22,
+      "price_in": 0.1,
+      "price_out": 0.5,
       "context_window": 1000000
     },
     {
       "rank": 18,
       "name": "Claude Opus 4.8",
-      "id": "cc/claude-opus-4-8",
+      "id": "kiro/claude-opus-4.8",
       "eligible": false,
-      "price_in": 0.74,
-      "price_out": 3.7,
+      "price_in": 0.35,
+      "price_out": 1.75,
       "context_window": 1000000
     },
     {
       "rank": 19,
-      "name": "GPT 5.3 Codex",
-      "id": "cb/gpt-5.3-codex",
+      "name": "GPT 6 Sol",
+      "id": "cx/gpt-6-sol",
       "eligible": false,
-      "price_in": 0.01925,
-      "price_out": 0.154,
+      "price_in": 0.18,
+      "price_out": 0.9,
       "context_window": 272000
     },
     {
       "rank": 20,
-      "name": "GPT 5.6 Sol",
-      "id": "cx/gpt-5.6-sol",
+      "name": "GPT 5.3 Codex",
+      "id": "cb/gpt-5.3-codex",
       "eligible": false,
-      "price_in": 0.05,
-      "price_out": 0.3,
+      "price_in": 0.49875,
+      "price_out": 3.99,
       "context_window": 272000
     }
   ]
