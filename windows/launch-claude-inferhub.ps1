@@ -12,7 +12,7 @@
 $RepoRoot = Split-Path -Parent $PSScriptRoot           # this repository
 $LiteLLMRoot = Join-Path $RepoRoot "shared\litellm"     # proxy config + scripts
 $LiteLLMOps = Join-Path $PSScriptRoot "litellm"         # start/stop scripts
-$DefaultModelId = "cb/deepseek-v4.1-flash"
+$DefaultModelId = "alicn/deepseek-v4.1-flash"
 
 # ---- packaged mode (issue #61, docs/specs/windows-package.md) ----
 # On when CCL_HOME is set (the claude-inferhub shim sets it) or install.json sits in
@@ -118,50 +118,50 @@ $VenvPy = Join-Path $VenvDir "Scripts\python.exe"
 # (tests\test_top20_tables.py checks that). An IRE fetch can replace these rows.
 # Cost is the best route's cheapest input ask, CostOut its output ask, both USDC per 1M tokens.
 $Models = @(
-  @{ Rank = 1; Name = "DeepSeek V4.1 Flash"; Id = "cb/deepseek-v4.1-flash"; Eligible = $false; Cost = "0.0015"; CostOut = "0.006" }
-  @{ Rank = 2; Name = "GLM 5.3 Flash"; Id = "cbcn/glm-5.3-flash"; Eligible = $true; Cost = "0.00225"; CostOut = "0.0075" }
-  @{ Rank = 3; Name = "MiniMax M3"; Id = "cbcn/minimax-m3"; Eligible = $true; Cost = "0.006"; CostOut = "0.024" }
-  @{ Rank = 4; Name = "Qwen3.8 Flash"; Id = "alicn/qwen3.8-flash"; Eligible = $true; Cost = "0.00015"; CostOut = "0.00047" }
-  @{ Rank = 5; Name = "GPT 5.6 Luna"; Id = "cb/gpt-5.6-luna"; Eligible = $false; Cost = "0.0022"; CostOut = "0.0132" }
-  @{ Rank = 6; Name = "DeepSeek V4 Flash"; Id = "cbcn/deepseek-v4-flash"; Eligible = $false; Cost = "0.0033"; CostOut = "0.0099" }
-  @{ Rank = 7; Name = "DeepSeek V4 Pro"; Id = "cbcn/deepseek-v4-pro"; Eligible = $false; Cost = "0.00924"; CostOut = "0.02772" }
-  @{ Rank = 8; Name = "DeepSeek V4 Pro 0813"; Id = "ali/deepseek-v4-pro-0813"; Eligible = $false; Cost = "0.0132"; CostOut = "0.0396" }
-  @{ Rank = 9; Name = "Kimi K2.7 Code"; Id = "cbcn/kimi-k2.7"; Eligible = $true; Cost = "0.01425"; CostOut = "0.06" }
-  @{ Rank = 10; Name = "DeepSeek V4 Flash 0731"; Id = "ali/deepseek-v4-flash-0731"; Eligible = $false; Cost = "0.0066"; CostOut = "0.0198" }
-  @{ Rank = 11; Name = "GLM 5.3"; Id = "cb/glm-5.3"; Eligible = $true; Cost = "0.0154"; CostOut = "0.0484" }
-  @{ Rank = 12; Name = "Gemini 3.6 Flash"; Id = "ag/gemini-3.6-flash-high"; Eligible = $false; Cost = "0.00075"; CostOut = "0.00375" }
-  @{ Rank = 13; Name = "Qwen3.8 Max 0902"; Id = "ali/qwen3.8-max-0902"; Eligible = $false; Cost = "0.01"; CostOut = "0.03" }
-  @{ Rank = 14; Name = "MiniMax M2.7"; Id = "mmcn/MiniMax-M2.7"; Eligible = $false; Cost = "0.0027"; CostOut = "0.0108" }
-  @{ Rank = 15; Name = "Qwen 3.8 Max"; Id = "ali/qwen3.8-max"; Eligible = $true; Cost = "0.016"; CostOut = "0.048" }
-  @{ Rank = 16; Name = "MiMo V2.5"; Id = "cmc/xiaomi/mimo-v2.5"; Eligible = $false; Cost = "0.02002"; CostOut = "0.04004" }
-  @{ Rank = 17; Name = "GPT 6 Luna"; Id = "cb/gpt-6-luna"; Eligible = $false; Cost = "0.0011"; CostOut = "0.0055" }
-  @{ Rank = 18; Name = "GLM 5.2"; Id = "cb/glm-5.2"; Eligible = $true; Cost = "0.0154"; CostOut = "0.0484" }
-  @{ Rank = 19; Name = "Qwen3.8 Omni Flash"; Id = "alicn/qwen3.8-omni-flash"; Eligible = $false; Cost = "0.00015"; CostOut = "0.00047" }
-  @{ Rank = 20; Name = "Muse Spark 1.3 Contributor"; Id = "cmc/meta/muse-spark-1.3-contributor"; Eligible = $false; Cost = "0.0499"; CostOut = "0.0998" }
+  @{ Rank = 1; Name = "DeepSeek V4.1 Flash"; Id = "alicn/deepseek-v4.1-flash"; Eligible = $true; Cost = "0.0015"; CostOut = "0.006" }
+  @{ Rank = 2; Name = "GLM 5.3 Flash"; Id = "cbcn/glm-5.3-flash"; Eligible = $true; Cost = "0.0201"; CostOut = "0.067" }
+  @{ Rank = 3; Name = "GPT 5.6 Luna"; Id = "cx/gpt-5.6-luna"; Eligible = $false; Cost = "0.0002"; CostOut = "0.0012" }
+  @{ Rank = 4; Name = "DeepSeek V4.1 Flash 1017"; Id = "alicn/deepseek-v4.1-flash-1017"; Eligible = $false; Cost = "0.0015"; CostOut = "0.006" }
+  @{ Rank = 5; Name = "DeepSeek V4 Flash"; Id = "cbcn/deepseek-v4-flash"; Eligible = $true; Cost = "0.03784"; CostOut = "0.11352" }
+  @{ Rank = 6; Name = "DeepSeek V4 Pro 0813"; Id = "alicn/deepseek-v4-pro-0813"; Eligible = $false; Cost = "0.0066"; CostOut = "0.0198" }
+  @{ Rank = 7; Name = "MiniMax M3.1 Flash"; Id = "cbcn/minimax-m3.1-flash"; Eligible = $false; Cost = "0.0201"; CostOut = "0.0804" }
+  @{ Rank = 8; Name = "Qwen3.8 Flash"; Id = "alitp/qwen3.8-flash"; Eligible = $true; Cost = "0.045"; CostOut = "0.141" }
+  @{ Rank = 9; Name = "GPT 6 Luna"; Id = "cx/gpt-6-luna"; Eligible = $false; Cost = "0.0001"; CostOut = "0.0005" }
+  @{ Rank = 10; Name = "DeepSeek V4.1 Flash 1214"; Id = "alicn/deepseek-v4.1-flash-1214"; Eligible = $false; Cost = "0.0075"; CostOut = "0.03" }
+  @{ Rank = 11; Name = "DeepSeek V4 Flash 0731"; Id = "alitp/deepseek-v4-flash-0731"; Eligible = $false; Cost = "0.066"; CostOut = "0.198" }
+  @{ Rank = 12; Name = "Hy4 Flash"; Id = "cbcn/hy4flash-free"; Eligible = $false; Cost = "0.042914"; CostOut = "0.129241" }
+  @{ Rank = 13; Name = "DeepSeek V4 Pro"; Id = "cbcn/deepseek-v4-pro"; Eligible = $true; Cost = "0.11352"; CostOut = "0.34056" }
+  @{ Rank = 14; Name = "Muse Spark 1.2 Contributor"; Id = "cmc/meta/muse-spark-1.2-contributor"; Eligible = $false; Cost = "0.05"; CostOut = "0.1" }
+  @{ Rank = 15; Name = "MiniMax M3.1 Flash Preview"; Id = "mm/MiniMax-M3.1-Flash-Preview"; Eligible = $false; Cost = "0.00015"; CostOut = "0.0006" }
+  @{ Rank = 16; Name = "Muse Spark 1.3 Contributor"; Id = "cmc/meta/muse-spark-1.3-contributor"; Eligible = $false; Cost = "0.05"; CostOut = "0.1" }
+  @{ Rank = 17; Name = "GLM-5.3 Flash"; Id = "mv/zai-glm-5-3-flash"; Eligible = $false; Cost = "0.003"; CostOut = "0.01" }
+  @{ Rank = 18; Name = "Gemini 3.8 Flash"; Id = "ag/gemini-3.8-flash-high"; Eligible = $false; Cost = "0.0075"; CostOut = "0.0375" }
+  @{ Rank = 19; Name = "GLM 5.3"; Id = "cbcn/glm-5.3"; Eligible = $true; Cost = "0.1876"; CostOut = "0.5896" }
+  @{ Rank = 20; Name = "Muse Ember 1.1"; Id = "mai/muse-ember-1.1"; Eligible = $false; Cost = "0.03472"; CostOut = "0.1736" }
 )
 # Frontier picks (IRE frontier list, InferHub routes, not CKFF) offered under the
 # Top 20 in the slot steps. Cost is the input price per 1M tokens.
 $FrontierModels = @(
-  @{ Rank = "F1"; Name = "GPT 6 Astra (272K ctx)"; Id = "cb/gpt-6-astra"; Eligible = $true; Cost = "0.11 in/0.55 out" }
-  @{ Rank = "F2"; Name = "Claude Fable 5"; Id = "cc/claude-fable-5"; Eligible = $true; Cost = "1.48 in/7.4 out" }
-  @{ Rank = "F3"; Name = "Claude Opus 5.5 (1000K ctx)"; Id = "cc/claude-opus-5-5"; Eligible = $true; Cost = "0.592 in/2.96 out" }
-  @{ Rank = "F4"; Name = "GPT 6.1 Sol (272K ctx)"; Id = "cx/gpt-6.1-sol"; Eligible = $true; Cost = "0.02 in/0.1 out" }
-  @{ Rank = "F5"; Name = "GPT 6 Sol (272K ctx)"; Id = "cb/gpt-6-sol"; Eligible = $true; Cost = "0.022 in/0.11 out" }
-  @{ Rank = "F6"; Name = "Gemini 3.1 Pro (1000K ctx)"; Id = "cb/gemini-3.1-pro"; Eligible = $true; Cost = "0.024 in/0.144 out" }
-  @{ Rank = "F7"; Name = "Claude Opus 4.7 (1000K ctx)"; Id = "cb/claude-opus-4.7-1m"; Eligible = $true; Cost = "0.055 in/0.275 out" }
-  @{ Rank = "F8"; Name = "Grok 4.7 (500K ctx)"; Id = "cb/grok-4.7"; Eligible = $true; Cost = "0.022 in/0.066 out" }
-  @{ Rank = "F9"; Name = "Qwen 3.8 Max (1000K ctx)"; Id = "ali/qwen3.8-max-0902"; Eligible = $true; Cost = "0.01 in/0.03 out" }
-  @{ Rank = "F10"; Name = "Grok 4.6 (500K ctx)"; Id = "cb/grok-4.6"; Eligible = $true; Cost = "0.022 in/0.066 out" }
-  @{ Rank = "F11"; Name = "GLM 5.3 (1000K ctx)"; Id = "cb/glm-5.3"; Eligible = $true; Cost = "0.0154 in/0.0484 out" }
-  @{ Rank = "F12"; Name = "GLM 5.2 (1000K ctx)"; Id = "cb/glm-5.2"; Eligible = $true; Cost = "0.0154 in/0.0484 out" }
-  @{ Rank = "F13"; Name = "GLM 5 (200K ctx)"; Id = "kiro/glm-5"; Eligible = $true; Cost = "0.5 in/1.6 out" }
-  @{ Rank = "F14"; Name = "Claude Fable 5.1"; Id = "cc/claude-fable-5-1"; Eligible = $false; Cost = "1.48 in/7.4 out" }
-  @{ Rank = "F15"; Name = "Claude Opus 5 (1000K ctx)"; Id = "cc/claude-opus-5"; Eligible = $false; Cost = "0.74 in/3.7 out" }
-  @{ Rank = "F16"; Name = "GPT 5.5 (272K ctx)"; Id = "cb/gpt-5.5"; Eligible = $false; Cost = "0.045 in/0.27 out" }
-  @{ Rank = "F17"; Name = "Claude Sonnet 5.5 (1000K ctx)"; Id = "ag/claude-sonnet-5-5"; Eligible = $false; Cost = "0.044 in/0.22 out" }
-  @{ Rank = "F18"; Name = "Claude Opus 4.8 (1000K ctx)"; Id = "cc/claude-opus-4-8"; Eligible = $false; Cost = "0.74 in/3.7 out" }
-  @{ Rank = "F19"; Name = "GPT 5.3 Codex (272K ctx)"; Id = "cb/gpt-5.3-codex"; Eligible = $false; Cost = "0.01925 in/0.154 out" }
-  @{ Rank = "F20"; Name = "GPT 5.6 Sol (272K ctx)"; Id = "cx/gpt-5.6-sol"; Eligible = $false; Cost = "0.05 in/0.3 out" }
+  @{ Rank = "F1"; Name = "GPT 6.3 Astra (272K ctx)"; Id = "cx/gpt-6.3-astra"; Eligible = $true; Cost = "0.152 in/0.76 out" }
+  @{ Rank = "F2"; Name = "Claude Opus 5.5 (1000K ctx)"; Id = "cc/claude-opus-5-5"; Eligible = $true; Cost = "0.72 in/3.6 out" }
+  @{ Rank = "F3"; Name = "GPT 6.1 Sol (500K ctx)"; Id = "cx/gpt-6.1-sol"; Eligible = $true; Cost = "0.038 in/0.19 out" }
+  @{ Rank = "F4"; Name = "GPT 6.1 Terra (500K ctx)"; Id = "cx/gpt-6.1-terra"; Eligible = $true; Cost = "0.019 in/0.095 out" }
+  @{ Rank = "F5"; Name = "Kimi K3.1 (1000K ctx)"; Id = "alicn/kimi-k3.1-pro"; Eligible = $true; Cost = "0.02 in/0.1 out" }
+  @{ Rank = "F6"; Name = "DeepSeek V4 Pro (1000K ctx)"; Id = "alicn/deepseek-v4-pro-0813"; Eligible = $true; Cost = "0.0066 in/0.0198 out" }
+  @{ Rank = "F7"; Name = "GLM 5.3 (1000K ctx)"; Id = "cbcn/glm-5.3"; Eligible = $true; Cost = "0.1876 in/0.5896 out" }
+  @{ Rank = "F8"; Name = "Claude Fable 5.2 (1000K ctx)"; Id = "cc/claude-fable-5-2"; Eligible = $false; Cost = "1.44 in/7.2 out" }
+  @{ Rank = "F9"; Name = "GPT 6.2 Astra (272K ctx)"; Id = "cx/gpt-6.2-astra"; Eligible = $false; Cost = "0.152 in/0.76 out" }
+  @{ Rank = "F10"; Name = "Claude Fable 5.1 (1000K ctx)"; Id = "cc/claude-fable-5-1"; Eligible = $false; Cost = "1.8 in/9.0 out" }
+  @{ Rank = "F11"; Name = "GPT 6.2 Sol (500K ctx)"; Id = "cx/gpt-6.2-sol"; Eligible = $false; Cost = "0.038 in/0.19 out" }
+  @{ Rank = "F12"; Name = "GPT 6 Astra (272K ctx)"; Id = "cx/gpt-6-astra"; Eligible = $false; Cost = "0.19 in/0.95 out" }
+  @{ Rank = "F13"; Name = "Claude Fable 5 (1000K ctx)"; Id = "cc/claude-fable-5"; Eligible = $false; Cost = "1.8 in/9.0 out" }
+  @{ Rank = "F14"; Name = "Claude Opus 5 (1000K ctx)"; Id = "cc/claude-opus-5"; Eligible = $false; Cost = "0.9 in/4.5 out" }
+  @{ Rank = "F15"; Name = "Gemini 3.1 Pro (1000K ctx)"; Id = "cb/gemini-3.1-pro"; Eligible = $false; Cost = "0.71 in/4.26 out" }
+  @{ Rank = "F16"; Name = "GPT 5.5 (1050K ctx)"; Id = "oai/gpt-5.5"; Eligible = $false; Cost = "0.76 in/4.56 out" }
+  @{ Rank = "F17"; Name = "Claude Sonnet 5.5 (1000K ctx)"; Id = "kiro/claude-sonnet-5.5"; Eligible = $false; Cost = "0.298 in/1.49 out" }
+  @{ Rank = "F18"; Name = "Claude Opus 4.8 (1000K ctx)"; Id = "kiro/claude-opus-4.8"; Eligible = $false; Cost = "0.745 in/3.725 out" }
+  @{ Rank = "F19"; Name = "GPT 6 Sol (272K ctx)"; Id = "cx/gpt-6-sol"; Eligible = $false; Cost = "0.038 in/0.19 out" }
+  @{ Rank = "F20"; Name = "GPT 5.3 Codex (272K ctx)"; Id = "cb/gpt-5.3-codex"; Eligible = $false; Cost = "? in/? out" }
 )
 
 # ---- Claude Code slots (issue #53) ----
