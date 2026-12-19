@@ -1,28 +1,30 @@
 {
   "_note": "Built-in defaults used when GitHub is unavailable and no cache exists. Top 20 matches shared/litellm/config/top20-builtin.csv and both launchers. Each ids list is ordered with IRE's selected best provider route first. The shown price is that route's cheapest listed ask; fixed seat ladders remain unchanged.",
-  "_as_of": "2026-10-10T02:13:18Z",
+  "_as_of": "2026-12-18T16:45:06Z",
   "source": "defaults",
   "top20": [
     {
       "rank": 1,
       "name": "DeepSeek V4.1 Flash",
       "vendor": "DeepSeek",
-      "eligible": false,
-      "gate_reasons": [
-        "not_routing_eligible"
-      ],
+      "eligible": true,
+      "gate_reasons": [],
       "cost_per_mtok": 0.0015,
       "price_in": 0.0015,
       "price_out": 0.006,
-      "blend_per_mtok": 0.027413,
+      "blend_per_mtok": 0.050426,
       "ids": [
-        "cb/deepseek-v4.1-flash",
-        "cbcn/deepseek-v4.1-flash",
-        "ali/deepseek-v4.1-flash",
         "alicn/deepseek-v4.1-flash",
+        "ali/deepseek-v4.1-flash",
+        "cbcn/deepseek-v4.1-flash",
+        "alitp/deepseek-v4.1-flash",
+        "ocg/deepseek-v4.1-flash",
         "cmc/deepseek/deepseek-v4.1-flash",
+        "az/DeepSeek-V4.1-Flash",
+        "cb/deepseek-v4.1-flash",
+        "fw/deepseek-v4p1-flash",
         "cp/cline-pass/deepseek-v4.1-flash",
-        "ocg/deepseek-v4.1-flash"
+        "orca/deepseek/deepseek-v4.1-flash"
       ]
     },
     {
@@ -31,281 +33,155 @@
       "vendor": "Z.ai",
       "eligible": true,
       "gate_reasons": [],
-      "cost_per_mtok": 0.00225,
-      "price_in": 0.00225,
-      "price_out": 0.0075,
-      "blend_per_mtok": 0.014517,
+      "cost_per_mtok": 0.0201,
+      "price_in": 0.0201,
+      "price_out": 0.067,
+      "blend_per_mtok": 0.081359,
       "ids": [
         "cbcn/glm-5.3-flash",
         "zai/glm-5.3-flash",
         "ocg/glm-5.3-flash",
+        "cmc/z-ai/glm-5.3-flash",
+        "cb/glm-5.3-flash",
+        "az/FW-GLM-5.3-Flash",
         "cp/cline-pass/glm-5.3-flash",
-        "cp/zai/glm-5.3-flash"
+        "cp/zai/glm-5.3-flash",
+        "orca/z-ai/glm-5.3-flash",
+        "tctp/glm-5.3-flash"
       ]
     },
     {
       "rank": 3,
-      "name": "MiniMax M3",
-      "vendor": "MiniMax",
-      "eligible": true,
-      "gate_reasons": [],
-      "cost_per_mtok": 0.006,
-      "price_in": 0.006,
-      "price_out": 0.024,
-      "blend_per_mtok": 0.06433,
-      "ids": [
-        "cbcn/minimax-m3",
-        "cb/minimax-m3",
-        "mmcn/MiniMax-M3",
-        "mm/MiniMax-M3",
-        "cp/cline-pass/minimax-m3",
-        "ocg/minimax-m3"
-      ]
-    },
-    {
-      "rank": 4,
-      "name": "Qwen3.8 Flash",
-      "vendor": "Alibaba/Qwen",
-      "eligible": true,
-      "gate_reasons": [],
-      "cost_per_mtok": 0.00015,
-      "price_in": 0.00015,
-      "price_out": 0.00047,
-      "blend_per_mtok": 0.016859,
-      "ids": [
-        "alicn/qwen3.8-flash",
-        "ali/qwen3.8-flash",
-        "ocg/qwen3.8-flash"
-      ]
-    },
-    {
-      "rank": 5,
       "name": "GPT 5.6 Luna",
       "vendor": "OpenAI",
       "eligible": false,
       "gate_reasons": [
         "open_weight_unverified"
       ],
-      "cost_per_mtok": 0.0022,
-      "price_in": 0.0022,
-      "price_out": 0.0132,
-      "blend_per_mtok": 0.051885,
+      "cost_per_mtok": 0.0002,
+      "price_in": 0.0002,
+      "price_out": 0.0012,
+      "blend_per_mtok": 0.039289,
       "ids": [
-        "cb/gpt-5.6-luna",
         "cx/gpt-5.6-luna",
+        "oai/gpt-5.6-luna",
+        "az/gpt-5.6-luna",
         "kiro/gpt-5.6-luna",
-        "ocg/gpt-5.6-luna"
+        "cmc/gpt-5.6-luna",
+        "cb/gpt-5.6-luna",
+        "ocg/gpt-5.6-luna",
+        "orca/openai/gpt-5.6-luna"
       ]
     },
     {
-      "rank": 6,
-      "name": "DeepSeek V4 Flash",
-      "vendor": "DeepSeek",
-      "eligible": false,
-      "gate_reasons": [
-        "not_routing_eligible"
-      ],
-      "cost_per_mtok": 0.0033,
-      "price_in": 0.0033,
-      "price_out": 0.0099,
-      "blend_per_mtok": 0.019844,
-      "ids": [
-        "cbcn/deepseek-v4-flash",
-        "cmc/deepseek/deepseek-v4-flash",
-        "ocg/deepseek-v4-flash"
-      ]
-    },
-    {
-      "rank": 7,
-      "name": "DeepSeek V4 Pro",
-      "vendor": "DeepSeek",
-      "eligible": false,
-      "gate_reasons": [
-        "not_routing_eligible"
-      ],
-      "cost_per_mtok": 0.00924,
-      "price_in": 0.00924,
-      "price_out": 0.02772,
-      "blend_per_mtok": 0.036738,
-      "ids": [
-        "cbcn/deepseek-v4-pro",
-        "cp/cline-pass/deepseek-v4-pro",
-        "cmc/deepseek/deepseek-v4-pro"
-      ]
-    },
-    {
-      "rank": 8,
-      "name": "DeepSeek V4 Pro 0813",
-      "vendor": "DeepSeek",
-      "eligible": false,
-      "gate_reasons": [
-        "not_routing_eligible",
-        "open_weight_unverified"
-      ],
-      "cost_per_mtok": 0.0132,
-      "price_in": 0.0132,
-      "price_out": 0.0396,
-      "blend_per_mtok": 0.070279,
-      "ids": [
-        "ali/deepseek-v4-pro-0813",
-        "alicn/deepseek-v4-pro-0813"
-      ]
-    },
-    {
-      "rank": 9,
-      "name": "Kimi K2.7 Code",
-      "vendor": "Moonshot",
-      "eligible": true,
-      "gate_reasons": [],
-      "cost_per_mtok": 0.01425,
-      "price_in": 0.01425,
-      "price_out": 0.06,
-      "blend_per_mtok": 0.066339,
-      "ids": [
-        "cbcn/kimi-k2.7",
-        "ali/kimi-k2.7-code",
-        "cmc/moonshotai/Kimi-K2.7-Code",
-        "moon/kimi-k2.7-code",
-        "ocg/kimi-k2.7-code"
-      ]
-    },
-    {
-      "rank": 10,
-      "name": "DeepSeek V4 Flash 0731",
-      "vendor": "DeepSeek",
-      "eligible": false,
-      "gate_reasons": [
-        "insufficient_provider_breadth",
-        "catalog_availability_below_minimum",
-        "release_date_unknown",
-        "not_routing_eligible",
-        "open_weight_unverified"
-      ],
-      "cost_per_mtok": 0.0066,
-      "price_in": 0.0066,
-      "price_out": 0.0198,
-      "blend_per_mtok": 0.01983,
-      "ids": [
-        "ali/deepseek-v4-flash-0731"
-      ]
-    },
-    {
-      "rank": 11,
-      "name": "GLM 5.3",
-      "vendor": "Z.ai",
-      "eligible": true,
-      "gate_reasons": [],
-      "cost_per_mtok": 0.0154,
-      "price_in": 0.0154,
-      "price_out": 0.0484,
-      "blend_per_mtok": 0.230074,
-      "ids": [
-        "cb/glm-5.3",
-        "cbcn/glm-5.3",
-        "ali/glm-5.3",
-        "alicn/glm-5.3",
-        "zai/glm-5.3",
-        "cp/cline-pass/glm-5.3",
-        "ocg/glm-5.3"
-      ]
-    },
-    {
-      "rank": 12,
-      "name": "Gemini 3.6 Flash",
-      "vendor": "Google",
-      "eligible": false,
-      "gate_reasons": [
-        "insufficient_provider_breadth",
-        "catalog_availability_below_minimum",
-        "release_date_unknown",
-        "open_weight_unverified"
-      ],
-      "cost_per_mtok": 0.00075,
-      "price_in": 0.00075,
-      "price_out": 0.00375,
-      "blend_per_mtok": 0.080823,
-      "ids": [
-        "ag/gemini-3.6-flash-high"
-      ]
-    },
-    {
-      "rank": 13,
-      "name": "Qwen3.8 Max 0902",
-      "vendor": "Alibaba/Qwen",
-      "eligible": false,
-      "gate_reasons": [
-        "insufficient_provider_breadth",
-        "catalog_availability_below_minimum",
-        "open_weight_unverified"
-      ],
-      "cost_per_mtok": 0.01,
-      "price_in": 0.01,
-      "price_out": 0.03,
-      "blend_per_mtok": 0.110077,
-      "ids": [
-        "ali/qwen3.8-max-0902"
-      ]
-    },
-    {
-      "rank": 14,
-      "name": "MiniMax M2.7",
+      "rank": 4,
+      "name": "DeepSeek V4.1 Flash 1017",
       "vendor": "",
       "eligible": false,
       "gate_reasons": [
         "tier_below_minimum",
         "capability_below_minimum",
-        "release_date_unknown"
+        "release_date_unknown",
+        "open_weight_unverified"
       ],
-      "cost_per_mtok": 0.0027,
-      "price_in": 0.0027,
-      "price_out": 0.0108,
-      "blend_per_mtok": 0.023572,
+      "cost_per_mtok": 0.0015,
+      "price_in": 0.0015,
+      "price_out": 0.006,
+      "blend_per_mtok": 0.073568,
       "ids": [
-        "mmcn/MiniMax-M2.7",
-        "cbcn/minimax-m2.7",
-        "mm/MiniMax-M2.7",
-        "cmc/MiniMaxAI/MiniMax-M2.7",
-        "ocg/minimax-m2.7"
+        "alicn/deepseek-v4.1-flash-1017",
+        "ali/deepseek-v4.1-flash-1017",
+        "mv/deepseek-v4-1-flash-1017",
+        "alitp/deepseek-v4.1-flash-1017",
+        "mm/DeepSeek-Flash",
+        "mmcn/DeepSeek-Flash",
+        "fw/deepseek-v4p1-flash-1017",
+        "orca/deepseek/deepseek-v4.1-flash-1017",
+        "tctp/deepseek/deepseek-flash"
       ]
     },
     {
-      "rank": 15,
-      "name": "Qwen 3.8 Max",
+      "rank": 5,
+      "name": "DeepSeek V4 Flash",
+      "vendor": "DeepSeek",
+      "eligible": true,
+      "gate_reasons": [],
+      "cost_per_mtok": 0.03784,
+      "price_in": 0.03784,
+      "price_out": 0.11352,
+      "blend_per_mtok": 0.073291,
+      "ids": [
+        "cbcn/deepseek-v4-flash",
+        "az/DeepSeek-V4-Flash",
+        "cmc/deepseek/deepseek-v4-flash",
+        "orca/deepseek/deepseek-v4-flash"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "DeepSeek V4 Pro 0813",
+      "vendor": "DeepSeek",
+      "eligible": false,
+      "gate_reasons": [
+        "open_weight_unverified"
+      ],
+      "cost_per_mtok": 0.0066,
+      "price_in": 0.0066,
+      "price_out": 0.0198,
+      "blend_per_mtok": 0.060706,
+      "ids": [
+        "alicn/deepseek-v4-pro-0813",
+        "ali/deepseek-v4-pro-0813",
+        "alitp/deepseek-v4-pro-0813",
+        "tctp/deepseek-v4-pro-202606"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "MiniMax M3.1 Flash",
+      "vendor": "",
+      "eligible": false,
+      "gate_reasons": [
+        "tier_below_minimum",
+        "capability_below_minimum",
+        "release_date_unknown",
+        "open_weight_unverified"
+      ],
+      "cost_per_mtok": 0.0201,
+      "price_in": 0.0201,
+      "price_out": 0.0804,
+      "blend_per_mtok": 0.046291,
+      "ids": [
+        "cbcn/minimax-m3.1-flash",
+        "mm/MiniMax-M3.1-Flash",
+        "mmcn/MiniMax-M3.1-Flash",
+        "cb/minimax-m3.1-flash",
+        "fw/minimax-m3p1-flash",
+        "ocg/minimax-m3.1-flash",
+        "orca/minimax/minimax-m3.1-flash"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Qwen3.8 Flash",
       "vendor": "Alibaba/Qwen",
       "eligible": true,
       "gate_reasons": [],
-      "cost_per_mtok": 0.016,
-      "price_in": 0.016,
-      "price_out": 0.048,
-      "blend_per_mtok": 0.158587,
+      "cost_per_mtok": 0.045,
+      "price_in": 0.045,
+      "price_out": 0.141,
+      "blend_per_mtok": 0.109002,
       "ids": [
-        "ali/qwen3.8-max",
-        "alicn/qwen3.8-max",
-        "cp/cline-pass/qwen3.8-max",
-        "ocg/qwen3.8-max"
+        "alitp/qwen3.8-flash",
+        "alicn/qwen3.8-flash",
+        "ocg/qwen3.8-flash",
+        "cmc/Qwen/Qwen3.8-Flash",
+        "ali/qwen3.8-flash",
+        "orca/qwen/qwen3.8-flash"
       ]
     },
     {
-      "rank": 16,
-      "name": "MiMo V2.5",
-      "vendor": "Xiaomi",
-      "eligible": false,
-      "gate_reasons": [
-        "not_routing_eligible"
-      ],
-      "cost_per_mtok": 0.02002,
-      "price_in": 0.02002,
-      "price_out": 0.04004,
-      "blend_per_mtok": 0.060538,
-      "ids": [
-        "cmc/xiaomi/mimo-v2.5",
-        "cp/cline-pass/mimo-v2.5",
-        "mimo/mimo-v2.5",
-        "ocg/mimo-v2.5"
-      ]
-    },
-    {
-      "rank": 17,
+      "rank": 9,
       "name": "GPT 6 Luna",
       "vendor": "OpenAI",
       "eligible": false,
@@ -315,36 +191,22 @@
         "release_date_unknown",
         "open_weight_unverified"
       ],
-      "cost_per_mtok": 0.0011,
-      "price_in": 0.0011,
-      "price_out": 0.0055,
-      "blend_per_mtok": 0.023254,
+      "cost_per_mtok": 0.0001,
+      "price_in": 0.0001,
+      "price_out": 0.0005,
+      "blend_per_mtok": 0.014088,
       "ids": [
+        "cx/gpt-6-luna",
+        "oai/gpt-6-luna",
+        "az/gpt-6-luna",
         "cb/gpt-6-luna",
-        "cx/gpt-6-luna"
+        "cmc/gpt-6-luna",
+        "ocg/gpt-6-luna"
       ]
     },
     {
-      "rank": 18,
-      "name": "GLM 5.2",
-      "vendor": "Z.ai",
-      "eligible": true,
-      "gate_reasons": [],
-      "cost_per_mtok": 0.0154,
-      "price_in": 0.0154,
-      "price_out": 0.0484,
-      "blend_per_mtok": 0.248734,
-      "ids": [
-        "cb/glm-5.2",
-        "cbcn/glm-5.2",
-        "ali/glm-5.2",
-        "alicn/glm-5.2",
-        "cmc/zai-org/GLM-5.2"
-      ]
-    },
-    {
-      "rank": 19,
-      "name": "Qwen3.8 Omni Flash",
+      "rank": 10,
+      "name": "DeepSeek V4.1 Flash 1214",
       "vendor": "",
       "eligible": false,
       "gate_reasons": [
@@ -353,17 +215,122 @@
         "release_date_unknown",
         "open_weight_unverified"
       ],
-      "cost_per_mtok": 0.00015,
-      "price_in": 0.00015,
-      "price_out": 0.00047,
-      "blend_per_mtok": 0.015628,
+      "cost_per_mtok": 0.0075,
+      "price_in": 0.0075,
+      "price_out": 0.03,
+      "blend_per_mtok": 0.037601,
       "ids": [
-        "alicn/qwen3.8-omni-flash",
-        "ali/qwen3.8-omni-flash"
+        "alicn/deepseek-v4.1-flash-1214",
+        "ali/deepseek-v4.1-flash-1214",
+        "alitp/deepseek-v4.1-flash-1214"
       ]
     },
     {
-      "rank": 20,
+      "rank": 11,
+      "name": "DeepSeek V4 Flash 0731",
+      "vendor": "DeepSeek",
+      "eligible": false,
+      "gate_reasons": [
+        "release_date_unknown",
+        "open_weight_unverified"
+      ],
+      "cost_per_mtok": 0.066,
+      "price_in": 0.066,
+      "price_out": 0.198,
+      "blend_per_mtok": 0.154141,
+      "ids": [
+        "alitp/deepseek-v4-flash-0731",
+        "alicn/deepseek-v4-flash-0731",
+        "az/DeepSeek-V4-Flash-0731",
+        "ali/deepseek-v4-flash-0731",
+        "tctp/deepseek-v4-flash-202605"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Hy4 Flash",
+      "vendor": "",
+      "eligible": false,
+      "gate_reasons": [
+        "tier_below_minimum",
+        "capability_below_minimum",
+        "release_date_unknown",
+        "open_weight_unverified"
+      ],
+      "cost_per_mtok": 0.042914,
+      "price_in": 0.042914,
+      "price_out": 0.129241,
+      "blend_per_mtok": 0.083156,
+      "ids": [
+        "cbcn/hy4flash-free",
+        "ocg/hy4-flash"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "DeepSeek V4 Pro",
+      "vendor": "DeepSeek",
+      "eligible": true,
+      "gate_reasons": [],
+      "cost_per_mtok": 0.11352,
+      "price_in": 0.11352,
+      "price_out": 0.34056,
+      "blend_per_mtok": 0.219874,
+      "ids": [
+        "cbcn/deepseek-v4-pro",
+        "alitp/deepseek-v4-pro",
+        "ds/deepseek-v4-pro",
+        "az/DeepSeek-V4-Pro",
+        "cmc/deepseek/deepseek-v4-pro",
+        "cp/cline-pass/deepseek-v4-pro",
+        "ocg/deepseek-v4-pro",
+        "orca/deepseek/deepseek-v4-pro"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Muse Spark 1.2 Contributor",
+      "vendor": "Meta",
+      "eligible": false,
+      "gate_reasons": [
+        "insufficient_provider_breadth",
+        "catalog_availability_below_minimum",
+        "release_date_unknown",
+        "not_routing_eligible",
+        "open_weight_unverified"
+      ],
+      "cost_per_mtok": 0.05,
+      "price_in": 0.05,
+      "price_out": 0.1,
+      "blend_per_mtok": 0.075786,
+      "ids": [
+        "cmc/meta/muse-spark-1.2-contributor",
+        "mai/muse-spark-1.2-contributor"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "MiniMax M3.1 Flash Preview",
+      "vendor": "",
+      "eligible": false,
+      "gate_reasons": [
+        "tier_below_minimum",
+        "capability_below_minimum",
+        "release_date_unknown",
+        "not_routing_eligible",
+        "open_weight_unverified"
+      ],
+      "cost_per_mtok": 0.00015,
+      "price_in": 0.00015,
+      "price_out": 0.0006,
+      "blend_per_mtok": 0.088125,
+      "ids": [
+        "mm/MiniMax-M3.1-Flash-Preview",
+        "mmcn/MiniMax-M3.1-Flash-Preview"
+      ]
+    },
+    {
+      "rank": 16,
       "name": "Muse Spark 1.3 Contributor",
       "vendor": "Meta",
       "eligible": false,
@@ -373,12 +340,101 @@
         "not_routing_eligible",
         "open_weight_unverified"
       ],
-      "cost_per_mtok": 0.0499,
-      "price_in": 0.0499,
-      "price_out": 0.0998,
-      "blend_per_mtok": 0.075758,
+      "cost_per_mtok": 0.05,
+      "price_in": 0.05,
+      "price_out": 0.1,
+      "blend_per_mtok": 0.075786,
       "ids": [
-        "cmc/meta/muse-spark-1.3-contributor"
+        "cmc/meta/muse-spark-1.3-contributor",
+        "cp/cline-pass/muse-spark-1.3-contributor",
+        "mai/muse-spark-1.3-contributor"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "GLM-5.3 Flash",
+      "vendor": "",
+      "eligible": false,
+      "gate_reasons": [
+        "insufficient_provider_breadth",
+        "catalog_availability_below_minimum",
+        "tier_below_minimum",
+        "capability_below_minimum",
+        "release_date_unknown",
+        "open_weight_unverified"
+      ],
+      "cost_per_mtok": 0.003,
+      "price_in": 0.003,
+      "price_out": 0.01,
+      "blend_per_mtok": 0.032711,
+      "ids": [
+        "mv/zai-glm-5-3-flash",
+        "fw/glm-5p3-flash"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "Gemini 3.8 Flash",
+      "vendor": "Google",
+      "eligible": false,
+      "gate_reasons": [
+        "insufficient_provider_breadth",
+        "catalog_availability_below_minimum",
+        "not_routing_eligible",
+        "open_weight_unverified"
+      ],
+      "cost_per_mtok": 0.0075,
+      "price_in": 0.0075,
+      "price_out": 0.0375,
+      "blend_per_mtok": 0.132768,
+      "ids": [
+        "ag/gemini-3.8-flash-high",
+        "orca/google/gemini-3.8-flash"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "GLM 5.3",
+      "vendor": "Z.ai",
+      "eligible": true,
+      "gate_reasons": [],
+      "cost_per_mtok": 0.1876,
+      "price_in": 0.1876,
+      "price_out": 0.5896,
+      "blend_per_mtok": 0.748115,
+      "ids": [
+        "cbcn/glm-5.3",
+        "zai/glm-5.3",
+        "alitp/glm-5.3",
+        "alicn/glm-5.3",
+        "ocg/glm-5.3",
+        "cmc/zai-org/GLM-5.3",
+        "cb/glm-5.3",
+        "ali/glm-5.3",
+        "az/FW-GLM-5.3",
+        "cp/cline-pass/glm-5.3",
+        "orca/z-ai/glm-5.3"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "Muse Ember 1.1",
+      "vendor": "",
+      "eligible": false,
+      "gate_reasons": [
+        "tier_below_minimum",
+        "capability_below_minimum",
+        "release_date_unknown",
+        "not_routing_eligible",
+        "open_weight_unverified"
+      ],
+      "cost_per_mtok": 0.03472,
+      "price_in": 0.03472,
+      "price_out": 0.1736,
+      "blend_per_mtok": 0.091881,
+      "ids": [
+        "mai/muse-ember-1.1",
+        "cmc/meta/muse-ember-1.1"
       ]
     }
   ],
