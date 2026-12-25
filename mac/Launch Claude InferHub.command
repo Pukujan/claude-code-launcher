@@ -50,7 +50,7 @@ NODE_MAJOR="${CLAUDE_IH_NODE_MAJOR:-24}"
 UV_INSTALLER_URL="${UV_INSTALLER_URL:-https://astral.sh/uv/install.sh}"
 CLAUDE_INSTALLER_URL="${CLAUDE_INSTALLER_URL:-https://claude.ai/install.sh}"
 
-DEFAULT_MODEL_ID="cb/deepseek-v4.1-flash"
+DEFAULT_MODEL_ID="cbcn/glm-5.3-flash"
 SEAT_ALIAS="sonnet"
 # Claude Code's auto-compact window: GPT 6 Astra (the opus slot's first model) has 272K.
 AUTO_COMPACT_WINDOW="272000"
@@ -99,26 +99,26 @@ OVERRIDES="$(cat "$OVR_FILE" 2>/dev/null)"
 # This copy is the last resort; it matches shared/litellm/config/top20-builtin.csv,
 # the Windows table and shared/ire/defaults.json (tests check all of them).
 # The two prices are the best route's cheapest listed asks per 1M tokens.
-MODELS='1|DeepSeek V4.1 Flash|cb/deepseek-v4.1-flash|false|0.0015|0.006
-2|GLM 5.3 Flash|cbcn/glm-5.3-flash|true|0.00225|0.0075
-3|MiniMax M3|cbcn/minimax-m3|true|0.006|0.024
-4|Qwen3.8 Flash|alicn/qwen3.8-flash|true|0.00015|0.00047
-5|GPT 5.6 Luna|cb/gpt-5.6-luna|false|0.0022|0.0132
-6|DeepSeek V4 Flash|cbcn/deepseek-v4-flash|false|0.0033|0.0099
-7|DeepSeek V4 Pro|cbcn/deepseek-v4-pro|false|0.00924|0.02772
-8|DeepSeek V4 Pro 0813|ali/deepseek-v4-pro-0813|false|0.0132|0.0396
-9|Kimi K2.7 Code|cbcn/kimi-k2.7|true|0.01425|0.06
-10|DeepSeek V4 Flash 0731|ali/deepseek-v4-flash-0731|false|0.0066|0.0198
-11|GLM 5.3|cb/glm-5.3|true|0.0154|0.0484
-12|Gemini 3.6 Flash|ag/gemini-3.6-flash-high|false|0.00075|0.00375
-13|Qwen3.8 Max 0902|ali/qwen3.8-max-0902|false|0.01|0.03
-14|MiniMax M2.7|mmcn/MiniMax-M2.7|false|0.0027|0.0108
-15|Qwen 3.8 Max|ali/qwen3.8-max|true|0.016|0.048
-16|MiMo V2.5|cmc/xiaomi/mimo-v2.5|false|0.02002|0.04004
-17|GPT 6 Luna|cb/gpt-6-luna|false|0.0011|0.0055
-18|GLM 5.2|cb/glm-5.2|true|0.0154|0.0484
-19|Qwen3.8 Omni Flash|alicn/qwen3.8-omni-flash|false|0.00015|0.00047
-20|Muse Spark 1.3 Contributor|cmc/meta/muse-spark-1.3-contributor|false|0.0499|0.0998'
+MODELS='1|GLM 5.3 Flash|cbcn/glm-5.3-flash|true|0.02145|0.0715
+2|DeepSeek V4.1 Flash|cbcn/deepseek-v4.1-flash|true|0.01485|0.0594
+3|DeepSeek V4 Flash 0731|alicn/deepseek-v4-flash-0731|false|0.0044|0.0132
+4|Qwen3.8 Flash|alicn/qwen3.8-flash|true|0.0222|0.06956
+5|DeepSeek V4 Flash|cbcn/deepseek-v4-flash|true|0.03916|0.11748
+6|MiniMax M3.1 Flash|cbcn/minimax-m3.1-flash|false|0.02145|0.0858
+7|DeepSeek V4.1 Flash 1017|alicn/deepseek-v4.1-flash-1017|false|0.0015|0.006
+8|DeepSeek V4.1 Flash 1214|alicn/deepseek-v4.1-flash-1214|false|0.0075|0.03
+9|GPT 5.6 Luna|cx/gpt-5.6-luna|false|0.0002|0.0012
+10|GPT 6 Luna|cx/gpt-6-luna|false|0.0001|0.0005
+11|Hy4 Flash|cbcn/hy4flash-free|false|0.0172|0.0518
+12|Qwen3.8 Omni Flash|alicn/qwen3.8-omni-flash|false|0.0222|0.06956
+13|GLM-5.3 Flash|mv/zai-glm-5-3-flash|false|0.003|0.01
+14|Claude Haiku 5.5|cc/claude-haiku-5-5|false|0.025|0.125
+15|DeepSeek V4 Pro 0813|alicn/deepseek-v4-pro-0813|false|0.0066|0.0198
+16|DeepSeek V4 Pro|cbcn/deepseek-v4-pro|true|0.11748|0.35244
+17|GLM 5.3|cbcn/glm-5.3|true|0.1834|0.5764
+18|Mistral Medium 3.5|mv/mistral-medium-3-5|false|0.0015|0.0075
+19|Mistral 5 Nano|mv/mistral-5-0-nano|false|0.0021|0.006
+20|Mistral 5 Flash|mv/mistral-5-0-flash|false|0.0042|0.012'
 
 MODEL_COUNT="$(printf '%s\n' "$MODELS" | grep -c '|')"
 
